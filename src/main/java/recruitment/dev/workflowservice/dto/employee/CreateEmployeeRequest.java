@@ -11,6 +11,7 @@ public record CreateEmployeeRequest(
         LocalDate hireDate,
         String position,
         Long departmentId,
-        Long roleId
+        Long roleId,
+        boolean active
 ) {
 }

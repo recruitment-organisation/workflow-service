@@ -42,7 +42,8 @@ public class ConvertCandidateDelegate implements JavaDelegate {
                         LocalDate.now(),
                         position == null || position.isBlank() ? "Employee" : position,
                         departmentId,
-                        employeeRoleId
+                        employeeRoleId,
+                        true
                 )
         );
 
